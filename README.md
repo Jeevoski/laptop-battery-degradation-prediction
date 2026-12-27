@@ -65,3 +65,12 @@ Contributions are welcome! Please feel free to open a Pull Request or create an 
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+
+## Battery Degradation Analysis
+
+This project focuses on analyzing laptop battery degradation
+using historical battery data.
+
+The analysis uses Python, Pandas, NumPy,
+Matplotlib and Scikit-learn.
